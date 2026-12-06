@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+models/
+output/
+assets/voices/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.zip
+.DS_Store

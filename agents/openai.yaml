@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考声线克隆与配音"
+  short_description: "从用户音频或录屏复用参考声线，合成新台词并保存命名音色供后续配音"
+  default_prompt: "用 $voice-clone 从我提供的录音复用声线，生成新文案试听并保存可复用音色。"
